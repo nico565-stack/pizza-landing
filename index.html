@@ -1,0 +1,167 @@
+<p><meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"></p>
+<style>
+    body, html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: 'Segoe UI', sans-serif;
+        color: #333;
+        overflow-x: hidden;
+        background: #fff;
+    }
+
+    /* Sfondo video */
+    .video-background {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0.4;
+        z-index: -1;
+    }
+
+    header {
+        text-align: center;
+        padding: 120px 20px 60px;
+        background: linear-gradient(135deg, rgba(0,200,0,0.4), rgba(255,255,255,0.4), rgba(255,50,50,0.4));
+        border-radius: 0 0 50% 50% / 0 0 20% 20%;
+        animation: fadeIn 2s ease-out;
+        color: #000;
+    }
+    header h1 {
+        font-size: 3rem;
+        margin: 0;
+        text-shadow: 1px 1px 4px #fff;
+        animation: slideIn 1.2s ease-out;
+    }
+    header p {
+        font-size: 1.3rem;
+        margin-top: 10px;
+        text-shadow: 1px 1px 3px #fff;
+    }
+
+    @keyframes fadeIn {from{opacity:0;} to{opacity:1;}}
+    @keyframes slideIn {from{transform:translateY(-50px);opacity:0;} to{transform:translateY(0);opacity:1;}}
+
+    section {
+        max-width: 1000px;
+        margin: auto;
+        padding: 40px 20px;
+        background: linear-gradient(135deg, rgba(0,200,0,0.1), rgba(255,255,255,0.3), rgba(255,50,50,0.1));
+        border-radius: 15px;
+        margin-bottom: 40px;
+        color: #333;
+    }
+
+    .highlight {
+        background: linear-gradient(90deg, rgba(0,200,0,0.2), rgba(255,255,255,0.4), rgba(255,50,50,0.2));
+        color: #333;
+        border-left: 6px solid #00c800;
+        padding: 20px;
+        margin-bottom: 30px;
+        font-size: 1.3rem;
+        font-weight: bold;
+        line-height: 1.6;
+        animation: fadeInUp 1.5s ease-out;
+        border-radius: 10px;
+    }
+    @keyframes fadeInUp {from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+
+    .timer {
+        font-size: 2rem;
+        text-align: center;
+        margin: 20px 0;
+        color: #008000;
+        font-weight: bold;
+        background: linear-gradient(90deg, rgba(0,200,0,0.2), rgba(255,255,255,0.3), rgba(255,50,50,0.2));
+        padding: 15px;
+        border-radius: 10px;
+        animation: pulse 2s infinite;
+    }
+    @keyframes pulse {0%{transform:scale(1);}50%{transform:scale(1.03);}100%{transform:scale(1);}}
+
+    .cta {
+        text-align: center;
+        background: linear-gradient(135deg, rgba(0,200,0,0.2), rgba(255,255,255,0.3), rgba(255,50,50,0.2));
+        color: #333;
+        padding: 40px 20px;
+        border-radius: 15px;
+        animation: fadeIn 1.8s ease-out;
+    }
+    .cta h2 {margin: 0 0 15px; font-size: 2rem; text-shadow: 1px 1px #fff;}
+    .cta p {font-size: 1.2rem; margin-bottom: 25px;}
+    .cta a {
+        display: inline-block;
+        padding: 15px 30px;
+        background: rgba(0,200,0,0.5);
+        color: #fff;
+        font-weight: bold;
+        border-radius: 6px;
+        text-decoration: none;
+        transition: 0.3s;
+        margin-bottom: 20px;
+    }
+    .cta a:hover {background: rgba(0,200,0,0.7); transform: scale(1.03);}
+
+    form input {
+        padding: 10px;
+        width: 70%;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        margin-bottom: 10px;
+        font-size: 1rem;
+    }
+    form button {
+        padding: 10px 20px;
+        background: #008000;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1rem;
+        font-weight: bold;
+    }
+    form button:hover {
+        background: #00c800;
+    }
+
+    footer {
+        background: linear-gradient(135deg, rgba(0,200,0,0.2), rgba(255,255,255,0.3), rgba(255,50,50,0.2));
+        color: #333;
+        text-align: center;
+        padding: 20px;
+        font-size: 0.9rem;
+    }
+
+    ul li {margin-bottom: 10px; font-size: 1.2rem;}
+</style>
+<!-- VIDEO BACKGROUND -->
+<p><video playsinline="" loop="loop" muted="" autoplay="autoplay" class="video-background">
+    <source type="video/mp4" src="https://cdn.pixabay.com/vimeo/448366398/oven-pizza-18411.mp4">
+    Il tuo browser non supporta il video.
+</source></video></p>
+<header>
+<h1>Serata Pizza in Campagna</h1>
+<p>Pizza Gourmet • Ingredienti a Km 0 • Artisti Pizzaioli PersiPop</p>
+</header>
+<section>
+<div class="highlight">🍕 Vivi un’esperienza unica sotto le stelle, circondato dal profumo della campagna e dalla passione dei maestri pizzaioli <strong>PersiPop</strong>. Ingredienti freschi, 100% locali, e creazioni gourmet che ti faranno dire “Ancora!”.</div>
+<h2>Perché non puoi mancare?</h2>
+<ul>
+<li>✨ Atmosfera magica e divertente in una location rustica</li>
+<li>🍅 Ingredienti freschissimi e a Km 0</li>
+<li>🎭 Show cooking live degli Artisti Pizzaioli PersiPop</li>
+<li>📅 Solo su prenotazione – Posti limitati</li>
+</ul>
+<div id="countdown" class="timer"></div>
+</section>
+<section class="cta">
+<h2>Prenota il tuo posto ora</h2>
+<p>Non perdere questa occasione: posti limitati, prenota subito!</p>
+<!-- Bottone diretto WhatsApp --> <a href="https://wa.me/393384805395?text=Vorrei%20prenotare%20per%20la%20Serata%20Pizza%20in%20Campagna">📲 Prenota su WhatsApp</a> <!-- Modulo WhatsApp con nome e numero di prenotazione --><form method="get" action="https://wa.me/393384805395" target="_blank">
+<input required="" placeholder="Inserisci nome e numero di prenotazione" name="text" type="text"> <br><button type="submit">📲 Invia prenotazione</button>
+</form></section>
+<footer>© 2025 Serata Pizza in Campagna - Tutti i diritti riservati</footer>
+<p> </p>
